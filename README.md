@@ -28,3 +28,12 @@
 [![Website](https://img.shields.io/badge/Website-Obersoft%20AI-blue?style=for-the-badge)](https://www.obersoftai.site)
 [![YouTube](https://img.shields.io/badge/YouTube-Obersoft%20AI-red?style=for-the-badge&logo=youtube&logoColor=white)](https://www.youtube.com/@obersoftai)
 [![LinkedIn](https://img.shields.io/badge/LinkedIn-Bhupinder-blue?style=for-the-badge&logo=linkedin&logoColor=white)](https://www.linkedin.com/in/obersoft-ai-438435398/)
+
+---
+
+## 📊 GitHub Stats
+
+![Bhupinder's GitHub stats](https://github-readme-stats.vercel.app/api?username=bhupinder339&show_icons=true&theme=radical)
+
+![Top Languages](https://github-readme-stats.vercel.app/api/top-langs/?username=bhupinder339&layout=compact&theme=radical)
+
